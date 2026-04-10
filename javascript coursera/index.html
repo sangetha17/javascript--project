@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Foodie Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍔 Foodie Hub</h1>
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Delicious Food Delivered To You</h2>
+    <button onclick="orderNow()">Order Now</button>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="food-container">
+        <div class="food-item">
+            <h3>Burger</h3>
+            <p>₹150</p>
+        </div>
+        <div class="food-item">
+            <h3>Pizza</h3>
+            <p>₹250</p>
+        </div>
+        <div class="food-item">
+            <h3>Pasta</h3>
+            <p>₹200</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We serve fresh and tasty food with love ❤️</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <button onclick="submitForm()">Submit</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
